@@ -5,22 +5,22 @@
 
 ## Beginner's guide
 
-- [Git](../Beginner's%20guide/Git)
-- [Java](../Beginner's%20guide/Java)
-- [JSF](../Beginner's%20guide/JSF)
-- [Internationalization](../Beginner's%20guide/Internationalization)
-- [SQL](../Beginner's%20guide/SQL)
+- [Git](../Git)
+- [Java](../Java)
+- [JSF](../JSF)
+- [Internationalization](../Internationalization)
+- [SQL](../SQL)
 
 ## Project's special
 
-- [Base setup & configuration](../Project's%20special/Base-setup-&-configuration)
-- [Access permissions](../Project's%20special/Access-permissions)
-- [Eclipse](../Project's%20special/Eclipse)
-- [IntelliJ IDEA](../Project's%20special/IntelliJ-IDEA)
-- [SOLR advanced queries](../Project's%20special/SOLR-advanced-queries)
-- [Styles and JavaScript](../Project's%20special/Styles-and-JavaScript)
-- [Use of Messages, Growls and Validation](../Project's%20special/Use-of-Messages,-Growls-and-Validation)
+- [Base setup & configuration](../Base-setup-&-configuration)
+- [Access permissions](../Access-permissions)
+- [Eclipse](../Eclipse)
+- [IntelliJ IDEA](../IntelliJ-IDEA)
+- [SOLR advanced queries](../SOLR-advanced-queries)
+- [Styles and JavaScript](../Styles-and-JavaScript)
+- [Use of Messages, Growls and Validation](../Use-of-Messages,-Growls-and-Validation)
 
 ## Lernweb archive
 
-- [Learnweb V2](../Versions/v2)
+- [Learnweb V2](../v2)
