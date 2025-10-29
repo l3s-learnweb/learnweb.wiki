@@ -2,14 +2,14 @@
 
 ## Java JDK
 
-1. You need Java JDK to compile Java-code. We use Java 21 as for now.
-2. Install any Java JDK 11, for example [Amazon Corretto 21](https://docs.aws.amazon.com/corretto/latest/corretto-21-ug/downloads-list.html)
+1. You need Java JDK to compile Java code. We use Java 21 for now.
+2. Install any Java JDK 11, for example [Temurin® JDK 21](https://adoptium.net/temurin/releases?version=21&os=any&arch=any)
 
 ## NodeJS
 
-1. To work with JavaScript or Styles, you will need to have NodeJS installed
-2. Download and install [NodeJS](https://nodejs.org/en/) (most likely you need Win64 build)
-3. To build CSS/JS files open a console and navigate to the Learnweb base directory. Run `npm run build` there
+1. To work with JavaScript or Styles, you will need to have NodeJS installed.
+2. Download and install [NodeJS](https://nodejs.org/en/download) (look for "get a prebuilt Node.js")
+3. To build CSS/JS files, open a console and navigate to the Learnweb base directory. Run `npm run build`.
 
 ## Tomcat
 
